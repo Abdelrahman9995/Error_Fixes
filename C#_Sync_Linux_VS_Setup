@@ -5,13 +5,13 @@ run on save extension
     "files.autoSave": "off",
     "git.confirmSync": false,
     "emeraldwalk.runonsave": {
-        "commands": [
-            {
-                "match": "\\.cs$",
-                "cmd": "cd ${workspaceFolder} && git add -- '*.cs' && git commit -m 'update ${fileBasename}' && git push"
-            }
-        ]
-    }
+    "commands": [
+        {
+            "match": "\\.cs$",
+            "cmd": "cd ${workspaceFolder} && git add --ignore-removal -- '*.cs' && git commit -m 'update ${fileBasename}' && git push"
+        }
+    ]
+}
 }
 
 My Machine Setup
