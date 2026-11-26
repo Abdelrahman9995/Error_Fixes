@@ -1,0 +1,35 @@
+run on save extension
+
+{
+    "workbench.startupEditor": "none",
+    "files.autoSave": "off",
+    "git.confirmSync": false,
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": "\\.cs$",
+                "cmd": "cd ${workspaceFolder} && git add -- '*.cs' && git commit -m 'update ${fileBasename}' && git push"
+            }
+        ]
+    }
+}
+
+My Machine Setup
+
+# 1. Install tools
+sudo apt install git gh
+
+# 2. Log in to GitHub for Git
+gh auth login
+gh auth setup-git
+
+# 3. Set your identity
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+git config --global pull.rebase false
+
+# 4. Get your code back
+cd ~/Documents
+git clone https://github.com/Abdelrahman9995/Lessons_Files.git C#_Files
+
+
