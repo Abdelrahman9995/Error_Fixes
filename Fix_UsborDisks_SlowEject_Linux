@@ -1,0 +1,5 @@
+sudo tee /etc/sysctl.d/99-usb-cache.conf <<EOF
+vm.dirty_bytes = 16777216
+vm.dirty_background_bytes = 8388608
+EOF
+sudo sysctl --system
