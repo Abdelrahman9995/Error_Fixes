@@ -1,0 +1,2 @@
+cd ~/Documents/C#_Files
+git add --ignore-removal -- '*.cs' && git commit -m "manual test" && git push
