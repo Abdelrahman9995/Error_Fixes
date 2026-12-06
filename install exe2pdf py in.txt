@@ -1,0 +1,13 @@
+#install exe2pdf.py in Android Phone
+
+pkg update && pkg upgrade
+pkg install python python-pillow
+pip install reportlab
+
+#Storage
+termux-setup-storage
+
+#Github Repo
+pkg install git
+git clone https://github.com/Abdelrahman9995/exe2pdf/exe2pdf.git
+cd exe2pdf
