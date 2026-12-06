@@ -9,5 +9,5 @@ termux-setup-storage
 
 #Github Repo
 pkg install git
-git clone https://github.com/Abdelrahman9995/exe2pdf/exe2pdf.git
+git clone https://github.com/Abdelrahman9995/exe2pdf.git
 cd exe2pdf
